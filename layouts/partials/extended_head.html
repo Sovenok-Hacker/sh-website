@@ -1,0 +1,39 @@
+<link rel="stylesheet" href="/katex/katex.min.css">
+<link rel="stylesheet" href="/terminal.css">
+<script defer src="/katex/katex.min.js"></script>
+<script defer src="/katex/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false}
+      ]
+    });"></script>
+
+<style>
+  /* "$ " prompt before post titles */
+  .post-title::before,
+  .post-title a::before {
+    content: "$ ";
+    color: var(--accent);
+  }
+  .post-title:has(a)::before {
+    content: none;
+  }
+
+  /* Single crisp border around code blocks */
+  .highlight {
+    border: 1px solid var(--accent) !important;
+    border-radius: 0 !important;
+    margin: 20px 0 !important;
+  }
+  .highlight pre {
+    border: none !important;
+    margin: 0 !important;
+  }
+
+  /* Hide empty tag/button containers if unused */
+  .post-tags:empty,
+  a.read-more:empty {
+    display: none;
+  }
+</style>
